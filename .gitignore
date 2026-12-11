@@ -1,0 +1,13 @@
+node_modules/
+dist/
+screenshots/
+.DS_Store
+*.log
+
+# 本地实验产物（体积较大 / 含个人素材）
+圣诞快乐*.html
+圣诞星光.html
+*.bak
+dream-film/
+scripts/xmas/
+.claude/
